@@ -1,0 +1,12 @@
+<h1>Login</h1>
+<form (ngSubmit)="onSubmit()">
+  <fieldset>
+    <label for="username">Username:</label>
+    <input id="username" name="username" [(ngModel)]="user.username" required />
+  </fieldset>
+  <fieldset>
+    <label for="password">Password:</label>
+    <input id="password" name="password" type="password" [(ngModel)]="user.password" required />
+  </fieldset>
+  <button type="submit">Login</button>
+</form>
